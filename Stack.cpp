@@ -16,7 +16,7 @@ bool Stack::isEmpty()
 	return length==0;
 }
 
-int Stack::top()
+char Stack::top()
 {
 	 return (*this)[0];;
 }
@@ -38,7 +38,7 @@ void Stack::pop()
 	length--;
 }
 
-void Stack::push(int item)
+void Stack::push(char item)
 {
 	// 1. Create a new node
 

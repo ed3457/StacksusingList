@@ -22,11 +22,11 @@ public:
 	int getLength(); // returns the size 
 	bool isEmpty();
 
-	int top();
+	char top();
 
 	void pop();
 
-	void push(int item);
+	void push(char item);
 
 	int operator[](int index);
 
